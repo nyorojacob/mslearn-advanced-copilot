@@ -77,3 +77,43 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+
+## Getting Started
+
+Follow these steps to run the Travel Weather API locally:
+
+1. **Clone the repository**  
+   ```sh
+   git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+   cd mslearn-advanced-copilot
+   ```
+
+2. **Build and start the dev container (recommended)**  
+   If using GitHub Codespaces or VS Code with Dev Containers, open the project and the environment will be set up automatically.
+
+3. **Manual setup (if not using a dev container)**  
+   - Install Python 3.10+
+   - Create and activate a virtual environment:
+     ```sh
+     python -m venv venv
+     source venv/bin/activate
+     ```
+   - Install dependencies:
+     ```sh
+     pip install -r requirements.txt
+     ```
+
+4. **Run the API server**
+   ```sh
+   uvicorn main:app --reload
+   ```
+
+5. **Access the API documentation**  
+   Open [http://localhost:8000/docs](http://localhost:8000/docs) in your browser to explore and test the endpoints.
+
+## Project Structure
+
+- `main.py`: FastAPI application with all API routes.
+- `weather.json`: Historical weather data.
+- `test_main.py`: Pytest unit tests for API endpoints.
+- `.devcontainer/`: Dev container configuration for VS Code/Codespaces.

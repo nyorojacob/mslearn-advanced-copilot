@@ -30,6 +30,11 @@ def root():
 def countries():
     return list(data.keys())
 
+@app.get('/countries/{country}')
+def cities(country: str):
+    if country not in data:
+        return []
+    return list(data[country].keys())
 
 @app.get('/countries/{country}/{city}/{month}')
 def monthly_average(country: str, city: str, month: str):
